@@ -8,16 +8,18 @@ redirect_from:
   - /about.html
 ---
 
-Shijie Zhang is currently an Associate Professor in [School of Computer Science](http://cs.njupt.edu.cn/) at [Nanjing University of Posts and Telecommunications (NJUPT)](https://www.njupt.edu.cn/). He received the Ph.D. degree from [Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/) in June 2025 (supervised by [Prof. Jiang Xiao](https://jxiao-hust.github.io/)). His research interests include blockchain scalability and blockchain security. His research outcomes have been published in premier journals and conferences including VLDB, ICDE, INFOCOM, ICDCS, SRDS, TKDE, TDSC, etc. He also serves as a youth editor of the [Blockchain journal](https://www.elspub.com/journals/blockchain/home/) and as an external reviewer for TDSC, TIFS, TMC, TSC, etc.
+Shijie Zhang is currently an Associate Professor in [School of Computer Science](http://cs.njupt.edu.cn/) at [Nanjing University of Posts and Telecommunications (NJUPT)](https://www.njupt.edu.cn/). He received the Ph.D. degree from [Huazhong University of Science and Technology (HUST)](https://www.hust.edu.cn/) in June 2025 (supervised by [Prof. Jiang Xiao](https://jxiao-hust.github.io/)). His research interests include blockchain scalability and blockchain security. His research outcomes have been published in premier journals and conferences including VLDB, ICDE, INFOCOM, ICDCS, SRDS, TKDE, TDSC, etc. He serves as a youth editor for [Blockchain: Research and Applications (BCRA)](https://www.sciencedirect.com/journal/blockchain-research-and-applications) and [ELSP Blockchain](https://www.elspub.com/journals/blockchain/home/). He is also an external reviewer for TDSC, TIFS, TMC, TSC, etc.
 
 ## News {#news}
 
+- **2026.12** One paper is accepted by BCRA.
 - **2026.5** One paper is accepted by IEEE TDSC.
 - **2026.4** One paper is accepted by IEEE TKDE.
 - **2025.12** One paper is accepted by IEEE INFOCOM.
 
 <h2 id="publications">Publications <span class="section-note">(*=corresponding author)</span></h2>
 
+- Xiaochuan Wu, **Shijie Zhang\***, Qirun Ji, Haiping Huang. Janus: A Complexity-Adaptive Hybrid Dispute Resolution Architecture for Optimistic Rollups. Blockchain: Research and Applications (BCRA), 2026. **(CCF-B)**
 - Lingyan Xue, Haiping Huang, Jiankuo Dong, Fu Xiao, and **Shijie Zhang**. Quantum-Resistant Data Sharing Scheme with Auditability for Internet of Vehicles. IEEE Transactions on Dependable and Secure Computing (TDSC), 2026. **(CCF A)**
 - Ru Cheng, Yifan Zhou, Jiang Xiao, **Shijie Zhang**, Haoyu Dong, Hai Jin, and Bo Li. Furion: Efficient and Atomic Cross-Blockchain Transactions Through Multi-Future Exploration. IEEE Transactions on Knowledge and Data Engineering (TKDE), 2026. **(CCF A)**
 - Cunyang Liu, Jiang Xiao, Haoyu Dong, Ru Cheng, Yifan Zhou, **Shijie Zhang**, and Hai Jin. JiangZiya: Dependency-aware Smart Contract Migration for Scalable Sharded Blockchains. In Proceedings of IEEE International Conference on Computer Communications (INFOCOM’26), 2026. **(CCF A)**
@@ -49,5 +51,6 @@ Shijie Zhang is currently an Associate Professor in [School of Computer Science]
 
 ## Professional Service {#professional-service}
 
+- Youth Editor: [Blockchain: Research and Applications (BCRA)](https://www.sciencedirect.com/journal/blockchain-research-and-applications) and [ELSP Blockchain](https://www.elspub.com/journals/blockchain/home/).
 - Technical Program Committee Member: ACM BCSI 2020–2025, IEEE ICDLT 2025, IEEE ICCE 2019, IEEE ISCT 2019...
 - Journal Peer Reviewer: IEEE TDSC, IEEE TIFS, IEEE TMC, IEEE TSC, FCS, BCRA...
